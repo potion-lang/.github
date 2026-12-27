@@ -7,6 +7,8 @@
 A statically typed language that compiles to the BEAM, the Erlang and Elixir virtual machine. Pure
 functions can also be compiled to native code.
 
+**[Take the tour](https://tour.potion-lang.org)**: lessons in the browser, with programs that you can change and run.
+
 ```potion
 module Greeter {
     export function hello(name: string): string {
