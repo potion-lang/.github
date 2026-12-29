@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/potion-language/potion/main/docs/potion.svg" alt="The Potion icon" width="96">
+  <img src="https://raw.githubusercontent.com/potion-lang/potion/main/docs/potion.svg" alt="The Potion icon" width="96">
 </p>
 
 # Potion
@@ -21,13 +21,13 @@ module Greeter {
 
 | Repository | What it is |
 |---|---|
-| [potion](https://github.com/potion-language/potion) | the compiler, the built-in library, the documentation, the formatter and the language server |
-| [web](https://github.com/potion-language/web) | JSON APIs, HTML pages, forms, logins and WebSockets |
-| [postgres](https://github.com/potion-language/postgres) | a Postgres database for checked `sql"..."` queries |
-| [tour](https://github.com/potion-language/tour) | the language tour: lessons whose programs can be changed and run |
-| [website](https://github.com/potion-language/website) | potion-lang.org |
-| [zed-potion](https://github.com/potion-language/zed-potion) | Potion in the Zed editor |
-| [tree-sitter-potion](https://github.com/potion-language/tree-sitter-potion) | the grammar, for editors |
+| [potion](https://github.com/potion-lang/potion) | the compiler, the built-in library, the documentation, the formatter and the language server |
+| [web](https://github.com/potion-lang/web) | JSON APIs, HTML pages, forms, logins and WebSockets |
+| [postgres](https://github.com/potion-lang/postgres) | a Postgres database for checked `sql"..."` queries |
+| [tour](https://github.com/potion-lang/tour) | the language tour: lessons whose programs can be changed and run |
+| [website](https://github.com/potion-lang/website) | potion-lang.org |
+| [zed-potion](https://github.com/potion-lang/zed-potion) | Potion in the Zed editor |
+| [tree-sitter-potion](https://github.com/potion-lang/tree-sitter-potion) | the grammar, for editors |
 
 Start with [the documentation](https://potion-lang.org/docs/) or
-[the examples](https://github.com/potion-language/potion/tree/main/examples).
+[the examples](https://github.com/potion-lang/potion/tree/main/examples).
